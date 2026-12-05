@@ -15,4 +15,6 @@ jobs:
       - name: Check the Mouth Vision site
         run: curl --fail --silent --show-error --location --retry 3 --retry-all-errors --retry-delay 10 --max-time 90 --output /dev/null https://mouth-vision.vercel.app/
       - name: Check the Mouth Cancer API
-        run: curl --fail --silent --show-error --location --retry 4 --retry-all-errors --retry-delay 15 --max-time 180 --output /dev/null https://huggingface.co/spaces/khizarali07/Mouth-Cancer-Backend
+        run: curl --fail --silent --show-error --location --retry 4 --retry-all-errors --retry-delay 15 --max-time 180 --output /dev/null https://khizarali07-mouth-cancer-backend.hf.space/
+      - name: Check the chatbot route
+        run: curl --fail --silent --show-error --location --retry 3 --retry-all-errors --retry-delay 10 --max-time 90 --output /dev/null https://khizarali07-mouth-cancer-backend.hf.space/chatbot/
