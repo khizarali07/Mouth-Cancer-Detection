@@ -6,7 +6,7 @@ function NotFound() {
       <div className="text-center space-y-6">
         <h1 className="text-4xl md:text-6xl font-bold text-gray-800">404</h1>
         <p className="text-lg md:text-2xl text-gray-600">
-          Oops! The page you're looking for doesn't exist.
+          Oops! The page you&apos;re looking for doesn&apos;t exist.
         </p>
         <div className="mt-6">
           <Link
